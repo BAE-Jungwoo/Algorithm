@@ -8,15 +8,11 @@ long long Repeat(int n) {
     arr[1] = 1; arr[2] = 2;
     int i = 3;
     
-    if (n == 1 || n == 2)
-        return arr[n];
-    
     while (i <= n) {
         arr[i] = (arr[i - 2] + arr[i - 1]) % 1234567;
-        if (i == n)
-           return arr[i];
         i++;
     }
+    return arr[n];
 }
 
 long long solution(int n) {
